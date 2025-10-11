@@ -1,0 +1,5 @@
+{
+  "vfs_path": "data/test_vfs.zip",
+  "script_path": "start_vfs.txt",
+  "config_path": "config.json"
+}
